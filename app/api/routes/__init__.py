@@ -1,0 +1,41 @@
+from app.api.routes import (
+    automation,
+    autonomy,
+    applications,
+    browser,
+    dashboard,
+    discovery,
+    documents,
+    exports,
+    founder_outreach,
+    jobs,
+    linkedin,
+    matching,
+    outreach,
+    profile,
+    providers,
+    settings,
+    startups,
+)
+
+ROUTERS = [
+    dashboard.router,
+    automation.router,
+    autonomy.router,
+    discovery.router,
+    startups.router,
+    outreach.router,
+    founder_outreach.router,
+    exports.router,
+    profile.router,
+    jobs.router,
+    linkedin.router,
+    matching.router,
+    documents.router,
+    applications.router,
+    providers.router,
+    browser.router,
+    settings.router,
+]
+
+__all__ = ["ROUTERS"]

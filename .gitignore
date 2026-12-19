@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local data: database, secrets, browser sessions, generated documents
+data/*
+!data/.gitkeep
+*.db
+*.sqlite3
+.env
+secrets.json
+
+# Frontend
+app/frontend/node_modules/
+app/frontend/dist/
+npm-debug.log*
+.vite/
+*.tsbuildinfo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
